@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Lumi</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1F2A37; max-width: 780px; margin: 0 auto; padding: 24px 18px 48px; background: #FAF8F5; }
+    h1 { color: #0F1722; font-size: 1.8rem; margin-bottom: 4px; }
+    h2 { color: #1F2A37; font-size: 1.2rem; margin-top: 28px; }
+    .meta { color: #5B6470; font-size: 0.92rem; margin-bottom: 24px; }
+    .box { background: #FFFFFF; border: 1px solid #E5E0D8; border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad de Lumi</h1>
+  <p class="meta">Versión 1.0 · Vigencia: Diciembre 2026 · Jurisdicción de referencia: Colombia (Ley 1581 de 2012 y Ley 1098 de 2006)</p>
+
+  <div class="box">
+    <strong>Resumen en una frase:</strong> Lumi funciona 100 % en tu teléfono, sin permiso de internet, sin servidores propios, sin cuentas en la nube y sin analíticas ni publicidad. Tus datos de salud nunca salen de tu dispositivo salvo cuando tú decides exportar o respaldar manualmente un archivo.
+  </div>
+
+  <h2>1. Qué datos trata la aplicación</h2>
+  <p>Los datos que ingresas voluntariamente —fechas de inicio y fin de sangrado, flujo, dolor, sueño, síntomas, temperatura basal, notas personales, eventos que alteran el ciclo y modos especiales— se almacenan únicamente en una base de datos local cifrada (SQLCipher con AES-256) protegida por una clave aleatoria guardada en Android Keystore.</p>
+
+  <h2>2. Sin recolección ni transferencia a terceros</h2>
+  <ul>
+    <li>Lumi no solicita permiso de <code>INTERNET</code> en Android.</li>
+    <li>No recopila identificadores publicitarios, telemetría, ubicación ni estadísticas de uso.</li>
+    <li>No vende, cede ni comparte información personal o sensible con terceros.</li>
+    <li>Las copias automáticas del sistema (Android Auto Backup) están desactivadas (<code>allowBackup="false"</code>).</li>
+  </ul>
+
+  <h2>3. Control total de la usuaria</h2>
+  <ul>
+    <li><strong>Bloqueo local:</strong> biometría/PIN del sistema y bloqueo de capturas de pantalla (<code>FLAG_SECURE</code>).</li>
+    <li><strong>Notificaciones neutras:</strong> los recordatorios opcionales solo usan frases neutras de una lista cerrada y nunca revelan datos de salud en la pantalla bloqueada.</li>
+    <li><strong>Exportación y copia cifrada:</strong> puedes exportar tus datos en JSON, CSV o resumen PDF, o crear una copia cifrada <code>.mtbk</code> (Argon2id + AES-256-GCM) bajo una frase de paso que solo tú conoces.</li>
+    <li><strong>Borrado parcial o total:</strong> puedes eliminar días, ciclos o ejecutar un borrado total inmediato que destruye la base local y la clave.</li>
+  </ul>
+
+  <h2>4. Menores de edad</h2>
+  <p>El uso por personas menores de 18 años requiere autorización de su representante legal conforme a la normativa colombiana de protección de datos personales sensibles.</p>
+
+  <h2>5. Aviso de salud</h2>
+  <p>Lumi es una herramienta informativa de seguimiento personal. <strong>No es un dispositivo médico, no realiza diagnósticos y no debe utilizarse como método anticonceptivo.</strong> Ante señales de alarma o dudas clínicas, consulta siempre a un profesional de la salud.</p>
+
+  <h2>6. Contacto</h2>
+  <p>Para consultas sobre esta política o derechos de protección de datos, puedes escribir al correo de soporte publicado en la ficha oficial de la tienda.</p>
+</body>
+</html>
